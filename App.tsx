@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Navbar } from "@/components/layout/Navbar";
+import { import { Navbar } from "./Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { RouterProvider, useLocation } from "@/hooks/useRouter";
